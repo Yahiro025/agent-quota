@@ -1,5 +1,5 @@
 # Built binary and ad-hoc debug/launch scratch
-agentquota.exe
+tidemark-quota.exe
 .debug-launch/
 .scratch/
 .codex/
@@ -9,12 +9,20 @@ agentquota.exe
 .gstack/
 .impeccable/
 .supabase/
-.scratch/
 .superpowers/
-.gstack/
-.debug-launch/
 # Local agent tool state (session logs and imported preferences)
 .qoder/
 .commandcode/
-# Stale build output; the helper builds to agentquota.exe
+.claude/
+.freebuff/
+# Local run outputs
+reports/
+research_notes/
+test-results/
+# Stale build output from the oldest helper name
 agent-quota.exe
+# Rust workspace build output
+tidemark-native/target/
+crates/tidemark-quota/target/
+# Release staging folder written by tidemark-native/scripts/package-release.ps1
+dist/
